@@ -1,4 +1,4 @@
-// ===== СЛОВАРЬ (из файлов Spotlight 2, 3, 4, 5) =====
+// ===== СЛОВАРЬ (из файлов Spotlight 2, 3, 4, 5, 6) =====
 const WORDS = {
   "Семья (2 кл)": [
     { en: "family", ru: "семья", tr: "[ˈfæmɪlɪ]" },
@@ -269,7 +269,7 @@ const WORDS = {
     { en: "guitar", ru: "гитара", tr: "[ɡiˈta:]" }
   ],
 
-   // ===== НОВЫЕ ТЕМЫ ИЗ SPOTLIGHT 5 =====
+  // ===== НОВЫЕ ТЕМЫ ИЗ SPOTLIGHT 5 =====
   "Частые глаголы (5 кл)": [
     { en: "draw", ru: "рисовать", tr: "[drɔ:]" },
     { en: "eat", ru: "есть", tr: "[i:t]" },
@@ -782,6 +782,321 @@ const WORDS = {
     { en: "see a dentist", ru: "посетить дантиста", tr: "[si: ə ˈdentɪst]" },
     { en: "take an aspirin", ru: "принять аспирин", tr: "[teɪk ən ˈæsprɪn]" },
     { en: "put lotion on", ru: "нанести лосьон", tr: "[pʊt ˈləʊʃn ɒn]" }
+  ],
+
+  // ===== НОВЫЕ ТЕМЫ ИЗ SPOTLIGHT 6 =====
+  "Родственники (6 кл)": [
+    { en: "father-in-law", ru: "свёкор (отец мужа), тесть (отец жены)", tr: "[ˡfa:ðǝ ın ˡlɔ:]" },
+    { en: "mother-in-law", ru: "свекровь (мать мужа), тёща (мать жены)", tr: "[ˡmᴧðǝ ın ˡlɔ:]" },
+    { en: "daughter", ru: "дочь", tr: "[ˡdɔ:tǝ]" },
+    { en: "son", ru: "сын", tr: "[sᴧn]" },
+    { en: "granddaughter", ru: "внучка", tr: "[ˡɡrӕndɔ:tǝ]" },
+    { en: "grandson", ru: "внук", tr: "[ˡɡrӕndsᴧn]" },
+    { en: "grandmother", ru: "бабушка", tr: "[ˡɡrӕndmᴧðǝ]" },
+    { en: "grandfather", ru: "дедушка", tr: "[ˡɡrӕndfa:ðǝ]" },
+    { en: "sister", ru: "сестра", tr: "[ˡsıstǝ]" },
+    { en: "brother", ru: "брат", tr: "[ˡbrᴧðǝ]" },
+    { en: "cousin", ru: "двоюродный брат, двоюродная сестра", tr: "[kᴧzn]" },
+    { en: "twins", ru: "близнецы", tr: "[twınz]" },
+    { en: "wife", ru: "жена", tr: "[ˡwaıf]" },
+    { en: "husband", ru: "муж", tr: "[ˡhᴧzbǝnd]" },
+    { en: "aunt", ru: "тётя", tr: "[a:nt]" },
+    { en: "uncle", ru: "дядя", tr: "[ˡᴧnkl]" },
+    { en: "nephew", ru: "племянник", tr: "[ˡnɛvju:]" },
+    { en: "niece", ru: "племянница", tr: "[ni:s]" }
+  ],
+  "Кто ты? (6 кл)": [
+    { en: "full name", ru: "полное имя (с фамилией)", tr: "[fʊl ˈneɪm]" },
+    { en: "home address", ru: "домашний адрес", tr: "[ˈhǝʊm ǝdˈrɛs]" },
+    { en: "nationality", ru: "национальность", tr: "[nӕʃǝˈnӕlǝtɪ]" },
+    { en: "identification number", ru: "идентификационный номер", tr: "[aɪdentɪfɪˈkeɪʃǝn ʹnʌmbə]" },
+    { en: "expiry date", ru: "дата истечения срока", tr: "[ɪksˈpaɪǝrɪ deɪt]" },
+    { en: "telephone number", ru: "телефонный номер", tr: "[ˈtɛlɛfǝʊn ˈnᴧmbǝ]" },
+    { en: "postcode", ru: "индекс", tr: "[ˈpǝʊstkǝʊd]" }
+  ],
+  "Притяжательные местоимения (6 кл)": [
+    { en: "mine", ru: "мой", tr: "[maɪn]" },
+    { en: "yours", ru: "твой, ваш", tr: "[jɔ:z]" },
+    { en: "his", ru: "его", tr: "[hɪz]" },
+    { en: "hers", ru: "её", tr: "[hз:z]" },
+    { en: "its", ru: "его, её (о неодуш. предмете, о животном)", tr: "[ɪts]" },
+    { en: "ours", ru: "наши", tr: "[aʊəz]" },
+    { en: "theirs", ru: "их", tr: "[ˈðeǝz]" }
+  ],
+  "Моё место (6 кл)": [
+    { en: "dining-room", ru: "столовая", tr: "[ˈdaɪnɪŋ ru:m]" },
+    { en: "living-room", ru: "гостиная", tr: "[ˈlɪvɪŋ ru:m]" },
+    { en: "bedroom", ru: "спальня", tr: "[ˈbɛdru:m]" },
+    { en: "kitchen", ru: "кухня", tr: "[ˈkɪtʃǝn]" },
+    { en: "bathroom", ru: "ванная", tr: "[ˈba:ϴrʊm]" },
+    { en: "study", ru: "кабинет", tr: "[ꞌstᴧdɪ]" },
+    { en: "clock", ru: "часы (настенные, настольные)", tr: "[klɒk]" },
+    { en: "bed", ru: "кровать", tr: "[bɛd]" },
+    { en: "computer", ru: "компьютер", tr: "[kᴧmꞌpju:tǝ]" },
+    { en: "cupboard", ru: "буфет", tr: "[ꞌkᴧbǝd]" },
+    { en: "wardrobe", ru: "шкаф", tr: "[ꞌwɔ:drǝʊb]" },
+    { en: "(wash)basin", ru: "таз, раковина в ванной, в туалете", tr: "[(ʹwɒʃ)beɪsǝn]" },
+    { en: "sink", ru: "раковина (на кухне)", tr: "[sɪŋk]" },
+    { en: "mirror", ru: "зеркало", tr: "[ꞌmɪrǝ]" },
+    { en: "bathtub", ru: "ванна", tr: "[ꞌba:ϴtᴧb]" },
+    { en: "shelves", ru: "полки", tr: "[ʃɛlvz]" },
+    { en: "vase", ru: "ваза", tr: "[va:z]" },
+    { en: "ceiling", ru: "потолок", tr: "[ꞌsi:lɪŋ]" },
+    { en: "curtains", ru: "занавески, шторы", tr: "[ˈkз:tǝnz]" },
+    { en: "fireplace", ru: "камин", tr: "[ꞌfaɪǝpleɪs]" },
+    { en: "newspaper", ru: "газета", tr: "[ꞌnju:speɪpǝ]" },
+    { en: "coffee table", ru: "журнальный столик", tr: "[ꞌkɒfɪ teɪbl]" },
+    { en: "flowers", ru: "цветы", tr: "[ꞌflaʊǝz]" },
+    { en: "cushions", ru: "диванные подушки", tr: "[ꞌkʊʃǝnz]" },
+    { en: "lamp", ru: "лампа", tr: "[lӕmp]" },
+    { en: "armchair", ru: "кресло", tr: "[ꞌa:mtʃeǝ]" }
+  ],
+  "Мой район (6 кл)": [
+    { en: "post office", ru: "почтовое отделение", tr: "[ˈpǝʊst ˈɒfɪs]" },
+    { en: "bank", ru: "банк", tr: "[bӕnk]" },
+    { en: "baker's", ru: "булочная", tr: "[ˈbeɪkǝz]" },
+    { en: "greengrocer's", ru: "фруктово-овощной магазин", tr: "[ˈɡrɪ:nɡǝʊsǝz]" },
+    { en: "supermarket", ru: "супермаркет", tr: "[ˈsu:pǝꞌma:kɪt]" },
+    { en: "library", ru: "библиотека", tr: "[ꞌlaɪbrǝrɪ]" },
+    { en: "pet shop", ru: "зоомагазин", tr: "[pɛt ʃɒp]" },
+    { en: "restaurant", ru: "ресторан", tr: "[ꞌrɛstǝrɒnt]" },
+    { en: "sports shop", ru: "спортивный магазин", tr: "[spɔ:ts ʃɒp]" },
+    { en: "newsagent's", ru: "газетный киоск", tr: "[ʹnju:zeɪdʒənts]" },
+    { en: "chemist's", ru: "аптека", tr: "[ʹkɛmɪsts]" }
+  ],
+  "Культурный уголок (6 кл)": [
+    { en: "avenue", ru: "проспект", tr: "[ꞌavǝnju:]" },
+    { en: "boulevard", ru: "бульвар", tr: "[ꞌbu:lǝva:d]" },
+    { en: "lane", ru: "переулок", tr: "[leɪn]" },
+    { en: "place", ru: "площадь", tr: "[pleɪs]" },
+    { en: "road", ru: "шоссе", tr: "[rǝʊd]" },
+    { en: "street", ru: "улица", tr: "[stri:t]" },
+    { en: "narrow", ru: "узкий", tr: "[ꞌnӕrǝʊ]" },
+    { en: "power", ru: "власть, сила", tr: "[ˈpaʊǝ]" },
+    { en: "store", ru: "магазин", tr: "[stɔ:]" }
+  ],
+  "Службы по вызову (6 кл)": [
+    { en: "electricity", ru: "электричество", tr: "[ɪlɛkʹtrɪsɪtɪ]" },
+    { en: "an electrician", ru: "электрик", tr: "[æn ɪlɛtʹtrɪʃn]" },
+    { en: "a plumber", ru: "сантехник", tr: "[æ ʹplʌmə]" },
+    { en: "the heating", ru: "отопление", tr: "[ʹhi:tɪŋ]" },
+    { en: "tap is leaking", ru: "кран течёт", tr: "[tæp ɪz ʹli:kɪŋ]" }
+  ],
+  "Дорожная безопасность (6 кл)": [
+    { en: "traffic lights", ru: "светофоры", tr: "[ꞌtrӕfɪk laɪts]" },
+    { en: "pavement", ru: "тротуар", tr: "[ꞌpeɪvmǝnt]" },
+    { en: "parking zone", ru: "парковочная зона", tr: "[ˈpa:kɪŋ zǝʊn]" },
+    { en: "pedestrian", ru: "пешеход", tr: "[pǝꞌdɛstrɪǝn]" },
+    { en: "zebra crossing", ru: "пешеходный переход", tr: "[ꞌzɛbrǝ ꞌkrɒsɪŋ]" },
+    { en: "traffic warden", ru: "дорожный инспектор, регулировщик", tr: "[ꞌtrӕfɪk wɔ:dn]" },
+    { en: "yellow line", ru: "желтая линия", tr: "[ꞌjɛlǝʊ ꞌlaɪn]" },
+    { en: "traffic sign", ru: "дорожный знак", tr: "[ꞌtrӕfɪk ꞌsaɪn]" },
+    { en: "wear", ru: "носить, пристёгивать", tr: "[wɛǝ]" },
+    { en: "walk straight across the road", ru: "идти прямо через дорогу (пересекать дорогу)", tr: "[wɒk strɛɪt ǝꞌkrɒs ðe rǝʊd]" },
+    { en: "look", ru: "смотреть", tr: "[lʊk]" },
+    { en: "run onto", ru: "выбегать на", tr: "[rᴧn ontǝ]" },
+    { en: "talk to", ru: "говорить с", tr: "[tɔ:k tu:]" },
+    { en: "walk on", ru: "идти на", tr: "[wɒk ɒn]" },
+    { en: "lean out of", ru: "высовываться из", tr: "[li:n aʊt ɒv]" },
+    { en: "the driver", ru: "водитель", tr: "[ðɛ ꞌdraɪvǝ]" },
+    { en: "both ways", ru: "оба пути", tr: "[both weɪz]" },
+    { en: "a seat belt", ru: "ремень безопасности", tr: "[ӕ si:t bɛlt]" },
+    { en: "cross", ru: "пересекать, переходить через", tr: "[krɒs]" },
+    { en: "parked cars", ru: "припаркованные машины", tr: "[pa:kt ka:z]" },
+    { en: "stand on", ru: "встать на", tr: "[stӕnd ɒn]" },
+    { en: "kerb", ru: "обочина", tr: "[kз:b]" },
+    { en: "traffic", ru: "движение, транспорт", tr: "[ꞌtrӕfɪk]" },
+    { en: "working condition", ru: "рабочее состояние", tr: "[ꞌwз:kɪŋ kǝnꞌdɪʃǝn]" },
+    { en: "the flow of traffic", ru: "поток транспорта", tr: "[flǝw ɒv ꞌtrӕfɪk]" },
+    { en: "bike lane", ru: "велосипедная дорожка", tr: "[baɪk leɪn]" },
+    { en: "bright clothes", ru: "яркие одежды", tr: "[braɪt klɒðz]" },
+    { en: "carry", ru: "нести, везти, перевозить", tr: "[ꞌkӕrɪ]" },
+    { en: "push somebody", ru: "толкать кого-либо", tr: "[pʊʃ ꞌsᴧmbǝdɪ]" },
+    { en: "handgrip", ru: "поручень", tr: "[ꞌhӕndɡrɪp]" },
+    { en: "annoy", ru: "раздражать", tr: "[ǝꞌnɔɪ]" },
+    { en: "wave", ru: "махать, волна", tr: "[weɪv]" },
+    { en: "rear view mirror", ru: "зеркало заднего видения", tr: "[rɛǝ vju: ꞌmɪrǝ]" },
+    { en: "door handles", ru: "дверные ручки", tr: "[dɔ: ꞌhӕndlz]" },
+    { en: "turn right", ru: "поверните направо", tr: "[tз:n raɪt]" },
+    { en: "turn left", ru: "поверните налево", tr: "[tз:n left]" },
+    { en: "speed limits", ru: "скоростные ограничения", tr: "[spi:d ꞌlɪmɪts]" },
+    { en: "route", ru: "маршрут", tr: "[ru:t]" }
+  ],
+  "Общественный транспорт Лондона (6 кл)": [
+    { en: "underground", ru: "метро", tr: "[ˈᴧndǝɡraund]" },
+    { en: "double-decker bus", ru: "двухэтажный автобус", tr: "[ˈdᴧbl ˈdɛkǝ bᴧs]" },
+    { en: "cab", ru: "кэб", tr: "[kӕb]" },
+    { en: "tube", ru: "метро", tr: "[tju:b]" },
+    { en: "different parts", ru: "разные части", tr: "[ˈdɪfrǝnt ˈpa:ts]" },
+    { en: "a nice view", ru: "прекрасный вид", tr: "[naɪs vju:]" },
+    { en: "upper deck", ru: "верхний этаж", tr: "[ˈᴧpǝ dɛk]" },
+    { en: "fast", ru: "быстрый", tr: "[fa:st]" },
+    { en: "passenger", ru: "пассажир", tr: "[ˈpӕsɪndӡǝ]" },
+    { en: "luggage", ru: "багаж", tr: "[ˈlᴧɡɪdӡ]" },
+    { en: "knowledge", ru: "знания", tr: "[ˈnɒlɪdӡ]" }
+  ],
+  "Московское метро (6 кл)": [
+    { en: "the voice of the announcer", ru: "голос диктора", tr: "[ðɛ vɔɪs ɒv ðɛ ǝˈnaʊnsǝ]" },
+    { en: "a mail voice", ru: "мужской голос", tr: "[ˈmeɪl ˈvoɪs]" },
+    { en: "a femail voice", ru: "женский голос", tr: "[ˈfi:meɪl ˈvɔɪs]" },
+    { en: "major (important) sights", ru: "важные достопримечательности", tr: "[ˈmeɪdӡǝ ɪmˈpɔ:tǝnt saɪts]" },
+    { en: "attraction", ru: "аттракцион", tr: "[ǝˈtrӕkʃǝn]" },
+    { en: "mosaic ceilings", ru: "мозаичные потолки", tr: "[mǝʊˈzeɪɪk ˈsi:lɪŋz]" },
+    { en: "chandeliers", ru: "люстры", tr: "[ʃӕndǝˈlɪǝz]" }
+  ],
+  "Как спросить и дать направление (6 кл)": [
+    { en: "Excuse me, how can I get to…?", ru: "Извините, как мне добраться до… ?", tr: "" },
+    { en: "Excuse me, could you tell me the way to…?", ru: "Извините, не могли бы вы мне подсказать путь до … ?", tr: "" },
+    { en: "Do you know where ... is?", ru: "Вы знаете где … ?", tr: "" },
+    { en: "Just cross this road (street) and… .", ru: "Просто пересеките эту дорогу и … .", tr: "" },
+    { en: "Just go up this road (street) and … .", ru: "Просто идите вверх по этой дороге и … .", tr: "" },
+    { en: "Just go down this road (street) and … .", ru: "Просто идите вниз по этой дороге и … .", tr: "" },
+    { en: "Take the 1st (2nd) turning on your left/right", ru: "Возьмите первый поворот на лево", tr: "" },
+    { en: "Turn right/left and go straight on.", ru: "Поверните направо и идите прямо.", tr: "" }
+  ],
+  "День за днём (6 кл)": [
+    { en: "brush teeth", ru: "чистить зубы", tr: "[ˈbrᴧʃ ˈti:ϴ]" },
+    { en: "play sports", ru: "играть в спортивные игры", tr: "[ˈpleɪ ˈspɔ:ts]" },
+    { en: "go to bed", ru: "идти спать", tr: "[ɡǝʊ tu: bɛd]" },
+    { en: "go to school", ru: "идти в школу", tr: "[ɡǝʊ tu: sku:l]" },
+    { en: "have breakfast", ru: "завтракать", tr: "[hӕv ˈbrɛkfǝst]" },
+    { en: "have dinner", ru: "обедать", tr: "[hӕv ˈdɪnǝ]" },
+    { en: "have supper", ru: "ужинать", tr: "[hӕv ˈsᴧpǝ]" },
+    { en: "have lessons at school", ru: "заниматься в школе", tr: "[hӕv ˈlɛsǝnz ӕt sku:l]" },
+    { en: "routine", ru: "распорядок, рутина", tr: "[ru:ˈti:n]" },
+    { en: "habit", ru: "привычка", tr: "[ˈhӕbɪt]" },
+    { en: "permanent state", ru: "постоянное состояние", tr: "[ˈpз:mǝnǝntˈsteɪt]" }
+  ],
+  "Рутина Гарри Поттера (6 кл)": [
+    { en: "dormitory", ru: "общая спальня (для учащихся)", tr: "[ʹdɔ:mɪt(ə)rɪ]" },
+    { en: "greenhouse", ru: "теплица, оранжерея", tr: "[ʹɡri:nhaʊs]" },
+    { en: "broomfights", ru: "бой на мётлах", tr: "[ʹbru:mfaɪts]" },
+    { en: "quidditch", ru: "квиддич, игра на мётлах", tr: "[ʹkwɪdɪʧ]" },
+    { en: "hide-and-seek", ru: "прятки", tr: "[haɪdnʹsi:k]" },
+    { en: "common room", ru: "общая комната", tr: "[ʹkɒmən ru:m]" },
+    { en: "dungeon", ru: "подземная тюрьма, темница", tr: "[ʹdʌn(d)ʒʌn]" }
+  ],
+  "Телепрограммы (6 кл)": [
+    { en: "sitcoms", ru: "сериалы (20,30 мин.) с закадровым смехом", tr: "[ˈsɪtkɒmz]" },
+    { en: "drama", ru: "драма", tr: "[ˈdra:mǝ]" },
+    { en: "music show", ru: "музыкальные шоу", tr: "[ˈmju:zɪk ʃǝʊ]" },
+    { en: "news", ru: "новости", tr: "[nju:s]" },
+    { en: "sports", ru: "спорт", tr: "[spɔ:ts]" },
+    { en: "reality show", ru: "реалити шоу", tr: "[ri:ˈӕlɪtɪ ʃǝʊ]" },
+    { en: "science fiction", ru: "научная фантастика", tr: "[ˈsaɪǝns ˈfɪkʃǝn]" },
+    { en: "talk show", ru: "ток-шоу", tr: "[tɔ:k ˈʃǝʊ]" }
+  ],
+  "Некоторые прилагательные (6 кл)": [
+    { en: "great", ru: "замечательный", tr: "[ɡreɪt]" },
+    { en: "exciting", ru: "захватывающий", tr: "[ɪkˈsaɪtɪŋ]" },
+    { en: "delicious", ru: "восхитительный", tr: "[dɪˈlɪʃǝs]" },
+    { en: "enjoyable", ru: "приятный", tr: "[ɪnˈdӡɔɪǝbl]" },
+    { en: "interesting", ru: "интересный", tr: "[ˈɪntrǝstɪŋ]" },
+    { en: "fantastic", ru: "фантастический", tr: "[fӕnˈtӕstɪk]" },
+    { en: "fine", ru: "хороший, прекрасный", tr: "[faɪn]" },
+    { en: "wonderful", ru: "чудесный", tr: "[ˈwᴧndǝfǝl]" },
+    { en: "boring", ru: "скучный", tr: "[ˈbɔ:rɪŋ]" },
+    { en: "awful", ru: "ужасный", tr: "[ˈɔ:fǝl]" },
+    { en: "terrible", ru: "страшный", tr: "[ˈtɛrɪbǝl]" },
+    { en: "disgusting", ru: "отвратительный", tr: "[dɪsˈɡᴧstɪŋ]" },
+    { en: "dull", ru: "скучный", tr: "[dᴧl]" },
+    { en: "horrible", ru: "жуткий, страшный", tr: "[ˈhɒrǝbl]" },
+    { en: "hate", ru: "ненавидеть", tr: "[heɪt]" },
+    { en: "don’t like", ru: "не любить", tr: "[dǝʊnt laɪk]" },
+    { en: "like", ru: "любить, нравиться", tr: "[laɪk]" },
+    { en: "love", ru: "любить (сильно)", tr: "[lᴧv]" },
+    { en: "Count me in!", ru: "рассчитывай на меня!", tr: "[ˈkǝʊnt mi: ˈɪn]" }
+  ],
+  "Связки (6 кл)": [
+    { en: "and", ru: "и", tr: "[ӕnd]" },
+    { en: "then", ru: "затем", tr: "[ðɛn]" },
+    { en: "after that", ru: "после этого", tr: "[ˈa:ftǝ ðӕt]" },
+    { en: "when", ru: "когда", tr: "[wɛn]" },
+    { en: "before", ru: "до того как, прежде чем", tr: "[bɪˈfɔ:]" },
+    { en: "perfect day", ru: "самый лучший день недели", tr: "[ˈpз:fɪkt deɪ]" }
+  ],
+  "Праздничное время (6 кл)": [
+    { en: "make the decorations", ru: "делать украшения", tr: "[meɪk ðɛ dɛkǝˈreɪʃnz]" },
+    { en: "make a phone call", ru: "делать телефонный звонок", tr: "[meɪk ӕ fǝʊn kɔ:l]" },
+    { en: "make tea", ru: "заваривать чай", tr: "[meɪk ti:]" },
+    { en: "make a special dish", ru: "делать особое блюдо", tr: "[meɪk ӕ spɛʃl dɪʃ]" },
+    { en: "make a cake", ru: "делать торт", tr: "[meɪk ӕ ˈkeɪk]" },
+    { en: "do the dusting", ru: "вытирать пыль", tr: "[du: ðɛ ˈdᴧstɪŋ]" },
+    { en: "do one’s homework", ru: "делать дом. работу", tr: "[du: wᴧns ˈhǝʊmwз:k]" },
+    { en: "do the gardening", ru: "заниматься садоводством", tr: "[du: ðe ˈɡa:dnɪŋ]" },
+    { en: "do the washing-up", ru: "мыть посуду", tr: "[du: ðɛ ˈwɔ:ʃɪŋ ᴧp]" },
+    { en: "do the shopping", ru: "делать покупки", tr: "[du: ðɛ ˈʃɒpɪŋ]" },
+    { en: "fried baby eels", ru: "жареные угрята", tr: "[fraɪd ˈbeɪbɪ i:lz]" },
+    { en: "delicious", ru: "очень вкусный", tr: "[dɪˈlɪʃǝs]" },
+    { en: "grapes", ru: "виноград", tr: "[ɡreɪps]" },
+    { en: "to be exited", ru: "быть взволнованным", tr: "[tu: bi: ɪkˈsaɪtɪd]" },
+    { en: "to mean", ru: "значить", tr: "[tu: mi:n]" },
+    { en: "celebrate", ru: "праздновать", tr: "[ˈsɛlǝbrɛɪt]" },
+    { en: "council workers", ru: "муниципальные работники", tr: "[ˈkaʊnsl ˈwз:kǝz]" },
+    { en: "to bake", ru: "печь", tr: "[tu:ˈbeɪk]" }
+  ],
+  "Давайте праздновать! (6 кл)": [
+    { en: "to make wreaths", ru: "делать венки", tr: "[tu: meɪk ri:ϴs]" },
+    { en: "to exchange gifts", ru: "обмениваться подарками", tr: "[tu: ɪksˈtʃɛɪndӡ ɡɪfts]" },
+    { en: "to wear costumes", ru: "одевать костюмы", tr: "[tu: wɛǝ ˈkɔstju:mz]" },
+    { en: "to offer flowers and sweets", ru: "предлагать цветы и конфеты", tr: "[tu: ˈɒfǝ flaʊǝs ӕnd swi:ts]" },
+    { en: "to eat traditional food", ru: "есть традиционную еду", tr: "[tu: i:t trǝˈdɪʃǝnǝl fʊd]" },
+    { en: "to watch parades", ru: "смотреть парады", tr: "[tu: wɒtʃ pǝˈreɪdz]" },
+    { en: "to watch the fireworks display", ru: "смотреть демонстрацию фейерверков", tr: "[tu: wɒtʃ ˈfaɪǝwз:ks dɪsˈpleɪ]" },
+    { en: "St. Patrick’s Day", ru: "День Святого Патрика", tr: "[sntˈpӕtrɪks deɪ]" },
+    { en: "Thanksgiving", ru: "День Благодарения", tr: "[ˈϴӕŋksɡɪvɪŋ]" },
+    { en: "Guy Fawkes Day", ru: "День Гая Фокса", tr: "[ɡaɪ ˈfɔ:ks deɪ]" },
+    { en: "Halloween", ru: "хеллоуин", tr: "[hӕlǝʊˈi:n]" },
+    { en: "May day", ru: "первое мая", tr: "[meɪ deɪ]" },
+    { en: "Valentine’s Day", ru: "День Валентина", tr: "[ˈvɛlɪntaɪnz deɪ]" },
+    { en: "absolutely", ru: "абсолютно", tr: "[ӕbsǝˈlu:tlɪ]" },
+    { en: "witch", ru: "ведьма", tr: "[wɪtʃ]" },
+    { en: "to terrify", ru: "пугать, ужасать", tr: "[tu: ˈtɛrɪfaɪ]" },
+    { en: "bobbing for apples", ru: "откусывание яблок (без помощи рук)", tr: "[ˈbɒbɪŋ fɔ: ӕplz]" },
+    { en: "musical chairs", ru: "музыкальные стулья (детская игра)", tr: "[ˈmju:zɪkǝl tʃɛǝz]" },
+    { en: "nearly all done", ru: "почти всё сделано", tr: "[ˈnɪǝlɪ ɔ:l dᴧn]" },
+    { en: "come over", ru: "заходить", tr: "[kᴧm ˈǝʊvǝ]" },
+    { en: "to be nearly over", ru: "скоро закончится", tr: "[tu: bi: ˈnɪǝlɪ ˈǝʊvǝ]" },
+    { en: "dress up", ru: "наряжаться", tr: "[drɛs ᴧp]" },
+    { en: "run out", ru: "заканчиваться", tr: "[rᴧn aʊt]" },
+    { en: "join in", ru: "присоединяться", tr: "[ˈdӡɔɪn ɪn]" },
+    { en: "pop round", ru: "заскочить", tr: "[pɒp ˈraʊnd]" },
+    { en: "guests", ru: "гости", tr: "[ɡɛsts]" }
+  ],
+  "Особые дни (6 кл)": [
+    { en: "to pray", ru: "молиться", tr: "[tu:ˈpreɪ]" },
+    { en: "to have a meal", ru: "кушать", tr: "[tu: hӕv ӕ mi:l]" },
+    { en: "to decorate the house", ru: "украшать дом", tr: "[tu:ˈdɛkǝreɪt ðɛ haʊs]" },
+    { en: "to visit people", ru: "посещать людей", tr: "[tu:ˈvɪzɪt pi:pl]" },
+    { en: "to make special lamps", ru: "делать особые лампы", tr: "[tu: meɪk spɛʃl lӕmps]" },
+    { en: "to light lamps", ru: "зажигать лампочки", tr: "[tu: laɪt lӕmps]" }
+  ],
+  "Высокогорные игры (6 кл)": [
+    { en: "meeting", ru: "встреча", tr: "[ˈmi:tɪŋ]" },
+    { en: "to take part", ru: "принимать участие", tr: "[tu: teɪk pa:t]" },
+    { en: "to compete", ru: "соревноваться", tr: "[tu: kǝmˈpi:t]" },
+    { en: "marching bands", ru: "марширующий оркестр", tr: "[ˈma:tʃɪŋ bӕndz]" },
+    { en: "to hold onto a rope", ru: "держаться за канат", tr: "[to: hǝʊld ˈɒntʊ ӕ rǝʊp]" },
+    { en: "tree trunk", ru: "ствол дерева", tr: "[tri: trᴧnk]" },
+    { en: "upright", ru: "вертикальный", tr: "[ˈᴧpraɪt]" },
+    { en: "to sell out", ru: "распродавать", tr: "[tu: sɛl aʊt]" },
+    { en: "hammer throw", ru: "метание молота", tr: "[ˈhӕmǝ ϴrǝʊ]" },
+    { en: "shot put", ru: "толкание ядра", tr: "[ʃɒt pʊt]" },
+    { en: "the hill run", ru: "бег по холмам", tr: "[ðɛ hɪl rᴧn]" },
+    { en: "tossing the caber", ru: "подбрасывание столба", tr: "[ˈtɒsɪŋ ðɛ ˈkeɪbǝ]" },
+    { en: "the tug of war", ru: "перетягивание каната", tr: "[tᴧɡ ɒv wɔ:]" }
+  ],
+  "Заказывая цветы (6 кл)": [
+    { en: "carnations", ru: "гвоздики", tr: "[ka:ˈneɪʃǝnz]" },
+    { en: "daisies", ru: "маргаритки", tr: "[ˈdeɪzɪɪz]" },
+    { en: "tulips", ru: "тюльпаны", tr: "[ˈtju:lɪps]" },
+    { en: "roses", ru: "розы", tr: "[ˈrǝʊzɪz]" },
+    { en: "sunflowers", ru: "подсолнухи", tr: "[ˈsᴧnflaʊǝz]" }
+  ],
+  "Свободное время (6 кл)": [
+    { en: "read books", ru: "читать книги", tr: "[ri:d bʊks]" },
+    { en: "meet my friends", ru: "встречаться с моими друзьями", tr: "[mi:t maɪ frɛndz]" },
+    { en: "go windsurfing", ru: "заниматься виндсёрфингом", tr: "[ɡǝʊ ˈwɪndsз:fɪŋ]" }
   ]
 };
 
@@ -808,8 +1123,8 @@ let currentQuestions = [];
 let currentIndex = 0;
 let score = 0;
 let answered = false;
-let continueBtn = null; // кнопка «Продолжить» для неправильного ответа
-let autoNextTimer = null; // таймер автоперехода при правильном ответе
+let continueBtn = null;
+let autoNextTimer = null;
 
 // Заполняем выпадающий список темами
 Object.keys(WORDS).forEach(theme => {
@@ -918,22 +1233,19 @@ function handleAnswer(btn, chosen, correct) {
   if (answered) return;
   answered = true;
 
-  // Подсвечиваем правильный вариант всегда
   const allOptions = optionsEl.querySelectorAll('.option');
   allOptions.forEach(o => {
     if (o.textContent === correct) o.classList.add('correct');
-    o.disabled = true; // блокируем повторные клики
+    o.disabled = true;
   });
 
   if (chosen === correct) {
-    // Правильно — автопереход через 1.2 сек
     score++;
     scoreEl.textContent = score;
     messageEl.textContent = '✅ Правильно!';
     messageEl.className = 'message good';
     autoNextTimer = setTimeout(goToNext, 1200);
   } else {
-    // Неправильно — подсвечиваем ошибку и показываем кнопку «Продолжить»
     btn.classList.add('wrong');
     messageEl.textContent = '❌ Правильный ответ: ' + correct;
     messageEl.className = 'message bad';
@@ -942,7 +1254,6 @@ function handleAnswer(btn, chosen, correct) {
     continueBtn.className = 'continue-btn';
     continueBtn.textContent = 'Продолжить →';
     continueBtn.addEventListener('click', goToNext);
-    // Вставляем кнопку после блока с вариантами
     optionsEl.insertAdjacentElement('afterend', continueBtn);
   }
 }
